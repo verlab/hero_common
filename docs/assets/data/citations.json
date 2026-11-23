@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
   "source_url": "https://openalex.org",
-  "generated_at": "2026-11-16T06:40:31.074810+00:00",
+  "generated_at": "2026-11-23T06:36:51.256167+00:00",
   "note": "OpenAlex for metadata; Semantic Scholar for citing lists when available. Not Google Scholar.",
   "seeds": [
     {
@@ -16,7 +16,7 @@
         "Mauricio FS Correa",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 25,
+      "cited_by_count": 28,
       "url": "https://doi.org/10.1007/s10514-023-10100-0",
       "key": "hero2",
       "role": "platform",
@@ -35,7 +35,7 @@
         "Héctor Azpúrua",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 34,
+      "cited_by_count": 36,
       "url": "https://doi.org/10.1109/sbr-lars-r.2017.8215317",
       "key": "hero2017",
       "role": "platform",
@@ -53,7 +53,7 @@
         "Paulo Alfredo Frota Rezeck",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 20,
+      "cited_by_count": 21,
       "url": "https://doi.org/10.1109/lra.2022.3190638",
       "key": "chemistry",
       "role": "related",
@@ -72,13 +72,13 @@
         "Renato Assunção",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "url": "https://doi.org/10.1109/iros51168.2021.9635928",
       "key": "transport",
       "role": "related",
       "cite_as": false,
       "openalex": "https://openalex.org/W3202854416",
-      "semantic_scholar_citations": 10
+      "semantic_scholar_citations": 11
     }
   ],
   "citing": [
@@ -149,7 +149,7 @@
       "authors": [
         "Dena Kadhim Muhsen",
         "Ahmed T. Sadiq",
-        "F. A. Raheem"
+        "F. Raheem"
       ],
       "cited_by_count": 18,
       "url": "https://www.semanticscholar.org/paper/175c6218b8a782581a1f8f2556ed302c648ee7f0"
@@ -199,6 +199,20 @@
       "url": "https://www.semanticscholar.org/paper/620a45490106175d36eaa7430a2173be928fc0a8"
     },
     {
+      "id": "c9a32b597bbf0ec14d23ac9611d4f3638ed59884",
+      "doi": "10.1109/IROS51168.2021.9635928",
+      "title": "Cooperative Object Transportation using Gibbs Random Fields",
+      "year": 2021,
+      "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+      "authors": [
+        "Paulo A. F. Rezeck",
+        "R. Assunção",
+        "L. Chaimowicz"
+      ],
+      "cited_by_count": 11,
+      "url": "https://www.semanticscholar.org/paper/c9a32b597bbf0ec14d23ac9611d4f3638ed59884"
+    },
+    {
       "id": "87a105a1422d70b25e251cda2b7b95bc309aad57",
       "doi": "10.1016/j.ohx.2026.e00747",
       "title": "PlatROB: An open-source, modular, and low-cost hardware platform for mobile robotics and AI education",
@@ -209,7 +223,7 @@
         "Julio Sinche",
         "Diego Quiroz",
         "Diego Arce",
-        "Elizabeth Villota"
+        "E. Villota"
       ],
       "cited_by_count": 10,
       "url": "https://www.semanticscholar.org/paper/87a105a1422d70b25e251cda2b7b95bc309aad57"
@@ -232,20 +246,6 @@
       "url": "https://www.semanticscholar.org/paper/83f71fefb9d9cf32267e3ac561cdda5db679ac0e"
     },
     {
-      "id": "c9a32b597bbf0ec14d23ac9611d4f3638ed59884",
-      "doi": "10.1109/IROS51168.2021.9635928",
-      "title": "Cooperative Object Transportation using Gibbs Random Fields",
-      "year": 2021,
-      "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
-      "authors": [
-        "Paulo A. F. Rezeck",
-        "R. Assunção",
-        "L. Chaimowicz"
-      ],
-      "cited_by_count": 10,
-      "url": "https://www.semanticscholar.org/paper/c9a32b597bbf0ec14d23ac9611d4f3638ed59884"
-    },
-    {
       "id": "ec1fa5f9f3dd7df19f766532b7cf32f885e867ff",
       "doi": "10.1007/978-3-030-60376-2_19",
       "title": "The Pi-puck Ecosystem: Hardware and Software Support for the e-puck and e-puck2",
@@ -253,12 +253,29 @@
       "venue": "ANTS Conference",
       "authors": [
         "Jacob M. Allen",
-        "Russell Joyce",
-        "Alan G. Millard",
+        "R. Joyce",
+        "A. Millard",
         "Ian Gray"
       ],
       "cited_by_count": 10,
       "url": "https://www.semanticscholar.org/paper/ec1fa5f9f3dd7df19f766532b7cf32f885e867ff"
+    },
+    {
+      "id": "8e7debeaffc9e6172a107788b297dff78bba1ce8",
+      "doi": "10.1109/ICRA57385.2026.11697586",
+      "title": "R2BC: Multi-Agent Imitation Learning from Single-Agent Demonstrations",
+      "year": 2025,
+      "venue": "IEEE International Conference on Robotics and Automation",
+      "authors": [
+        "Connor Mattson",
+        "Varun Raveendra",
+        "Ellen R. Novoseller",
+        "Nicholas R. Waytowich",
+        "V. Lawhern",
+        "Daniel S. Brown"
+      ],
+      "cited_by_count": 7,
+      "url": "https://www.semanticscholar.org/paper/8e7debeaffc9e6172a107788b297dff78bba1ce8"
     },
     {
       "id": "4c65bb1f749aea14b2bfcff1653f6c697e5189f0",
@@ -267,7 +284,7 @@
       "year": 2022,
       "venue": "IEEE/SICE International Symposium on System Integration",
       "authors": [
-        "M. Starks",
+        "Michael R. Starks",
         "A. Gupta",
         "S. V",
         "Ramviyas Parasuraman"
@@ -288,23 +305,6 @@
       "url": "https://www.semanticscholar.org/paper/4391722a2829ef09851cccb20f2b9c2e23757812"
     },
     {
-      "id": "8e7debeaffc9e6172a107788b297dff78bba1ce8",
-      "doi": "10.1109/ICRA57385.2026.11697586",
-      "title": "R2BC: Multi-Agent Imitation Learning from Single-Agent Demonstrations",
-      "year": 2025,
-      "venue": "IEEE International Conference on Robotics and Automation",
-      "authors": [
-        "Connor Mattson",
-        "Varun Raveendra",
-        "Ellen R. Novoseller",
-        "Nicholas R. Waytowich",
-        "V. Lawhern",
-        "Daniel S. Brown"
-      ],
-      "cited_by_count": 5,
-      "url": "https://www.semanticscholar.org/paper/8e7debeaffc9e6172a107788b297dff78bba1ce8"
-    },
-    {
       "id": "d875e2e52af8adbce1d8cc50e032d18262cc6f89",
       "doi": "10.1145/3491101.3516387",
       "title": "Calmbots: Exploring Possibilities of Multiple Insects with On-hand Devices and Flexible Controls as Creation Interfaces",
@@ -316,9 +316,9 @@
         "Masaaki Sadasue",
         "Shieru Suzuki",
         "Jun-Li Lu",
-        "Yoichi Ochiai"
+        "Y. Ochiai"
       ],
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "url": "https://www.semanticscholar.org/paper/d875e2e52af8adbce1d8cc50e032d18262cc6f89"
     },
     {
@@ -360,8 +360,8 @@
       "year": 2019,
       "venue": "Emitor: Jurnal Teknik Elektro",
       "authors": [
-        "R. Pamungkas",
-        "Bana Handaga"
+        "Ragil Pamungkas",
+        "B. Handaga"
       ],
       "cited_by_count": 4,
       "url": "https://www.semanticscholar.org/paper/fef6bf479db02f0805f92bfab5c525debd8752c1"
@@ -403,7 +403,7 @@
       "venue": "Italian National Conference on Sensors",
       "authors": [
         "Fouad Chaouki Refis",
-        "N. A. Mahammedi",
+        "N. Mahammedi",
         "Chaker Abdelaziz Kerrache",
         "S. Dhelim"
       ],
@@ -475,7 +475,7 @@
       "venue": "International Workshop on Modelling and Simulation for Autonomous Systems",
       "authors": [
         "F. Arvin",
-        "T. Krajník",
+        "T. Krajnı́k",
         "A. E. Turgut"
       ],
       "cited_by_count": 3,
@@ -573,9 +573,9 @@
       "venue": "Robotics Auton. Syst.",
       "authors": [
         "Armando Alves",
-        "Víctor Costa da Silva Campos",
+        "V. C. da Silva Campos",
         "Leonardo H. M. C. dos Santos",
-        "D. Macharet"
+        "Douglas G. Macharet"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/496bfe189a0aa4cceafe7bff70b2485f41778fee"
@@ -648,7 +648,7 @@
       "authors": [
         "Leonardo H. M. C. dos Santos",
         "Caio C. G. Ribeiro",
-        "D. Macharet"
+        "Douglas G. Macharet"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/49ffe23a8a6e9ea57ae703e63cad18f65e5da031"
@@ -662,7 +662,7 @@
       "authors": [
         "A. Saavedra",
         "T. Duran",
-        "R. Prado"
+        "R. A. Prado"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/c35d929c7c630e7d06c96d5095563faa279c4b3e"
@@ -675,7 +675,7 @@
       "venue": "2025 IEEE Latin American School on Computational Intelligence and Robotics (SAIBOT)",
       "authors": [
         "Gonzales Abel",
-        "Saavedra Marcelo",
+        "S. Marcelo",
         "Villanueva Tavira Jonathan"
       ],
       "cited_by_count": 0,
@@ -689,7 +689,7 @@
       "venue": "Italian National Conference on Sensors",
       "authors": [
         "Michal Lajčiak",
-        "Ján Vachálek"
+        "J. Vachálek"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/c2bef77931d3535cf52d384ffd6c5580f5fc18a7"
@@ -729,7 +729,7 @@
         "S. Kumar",
         "R. Vignesh",
         "P. Chandru",
-        "S. Wesley Moses Samdoss"
+        "S. W. M. Samdoss"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/cbac20a5a4cc1193e4a481fd15f73e1340520354"
@@ -748,7 +748,7 @@
         "Pablo M. Paula",
         "Vitor O. Koch",
         "Osney N. Matos",
-        "M. Silva"
+        "Michel M. Silva"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/c1cb01821380a1423562832c96d2fa5040b02ce9"
@@ -761,7 +761,7 @@
       "venue": "Anais do XXXVII Concurso de Teses e Dissertações (CTD 2024)",
       "authors": [
         "Paulo A. F. Rezeck",
-        "Luiz Chaimowicz"
+        "L. Chaimowicz"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/6619fa092a26361bc686301a3d182431d1a4de28"
@@ -775,7 +775,7 @@
       "authors": [
         "L. Santos",
         "Caio C. G. Ribeiro",
-        "D. Macharet"
+        "Douglas G. Macharet"
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/638619827d1512d6ea966b21420a9e3e87eb21e9"
@@ -807,7 +807,7 @@
         "Paulo A. F. Rezeck",
         "Gabriel S. Luz",
         "Tiago de Rezende Alves",
-        "D. Macharet",
+        "Douglas G. Macharet",
         "L. Chaimowicz"
       ],
       "cited_by_count": 0,
@@ -820,7 +820,7 @@
       "year": 2020,
       "venue": "IFAC-PapersOnLine",
       "authors": [
-        "N. Rathakrishnan",
+        "Nirmal Rathakrishnan",
         "Patrick Göttsch",
         "H. Werner"
       ],
