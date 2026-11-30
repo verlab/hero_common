@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
   "source_url": "https://openalex.org",
-  "generated_at": "2026-11-23T06:36:51.256167+00:00",
+  "generated_at": "2026-11-30T06:37:58.687087+00:00",
   "note": "OpenAlex for metadata; Semantic Scholar for citing lists when available. Not Google Scholar.",
   "seeds": [
     {
@@ -35,7 +35,7 @@
         "Héctor Azpúrua",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 36,
+      "cited_by_count": 37,
       "url": "https://doi.org/10.1109/sbr-lars-r.2017.8215317",
       "key": "hero2017",
       "role": "platform",
@@ -348,7 +348,7 @@
         "Shi-Liang Guo",
         "Pei-Dong Huo",
         "Yin Zhang",
-        "Shiyu Zhao"
+        "Shi-Yu Zhao"
       ],
       "cited_by_count": 4,
       "url": "https://www.semanticscholar.org/paper/84e5cd22551fbcc9c577c184d1acd91a9f79c0c5"
@@ -582,10 +582,10 @@
     },
     {
       "id": "ca9d39903c11c818b290c876cc42083624fce6b4",
-      "doi": "10.48550/arXiv.2608.06587",
+      "doi": "10.1109/IROS61738.2026.11776188",
       "title": "SyncSBC: Decentralized Swarm Behavior Prediction for Synchronized Autonomous Control",
       "year": 2026,
-      "venue": "arXiv.org",
+      "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
       "authors": [
         "Varun Raveendra",
         "Connor Mattson",
