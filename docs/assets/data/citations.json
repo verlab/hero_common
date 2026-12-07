@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
   "source_url": "https://openalex.org",
-  "generated_at": "2026-11-30T06:37:58.687087+00:00",
+  "generated_at": "2026-12-07T06:37:38.327836+00:00",
   "note": "OpenAlex for metadata; Semantic Scholar for citing lists when available. Not Google Scholar.",
   "seeds": [
     {
@@ -13,16 +13,16 @@
       "authors": [
         "Paulo Alfredo Frota Rezeck",
         "Héctor Azpúrua",
-        "Mauricio FS Correa",
+        "Maurício Ferrari Santos Corrêa",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 28,
+      "cited_by_count": 30,
       "url": "https://doi.org/10.1007/s10514-023-10100-0",
       "key": "hero2",
       "role": "platform",
       "cite_as": true,
       "openalex": "https://openalex.org/W4221150571",
-      "semantic_scholar_citations": 21
+      "semantic_scholar_citations": 22
     },
     {
       "id": "https://openalex.org/W2775084240",
@@ -35,7 +35,7 @@
         "Héctor Azpúrua",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 37,
+      "cited_by_count": 38,
       "url": "https://doi.org/10.1109/sbr-lars-r.2017.8215317",
       "key": "hero2017",
       "role": "platform",
@@ -72,7 +72,7 @@
         "Renato Assunção",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "url": "https://doi.org/10.1109/iros51168.2021.9635928",
       "key": "transport",
       "role": "related",
@@ -137,7 +137,7 @@
         "Maurício F. S. Corrêa",
         "L. Chaimowicz"
       ],
-      "cited_by_count": 21,
+      "cited_by_count": 22,
       "url": "https://www.semanticscholar.org/paper/d0aeebcb0d9c28e2300fe561f7fb22333e8db501"
     },
     {
@@ -274,7 +274,7 @@
         "V. Lawhern",
         "Daniel S. Brown"
       ],
-      "cited_by_count": 7,
+      "cited_by_count": 8,
       "url": "https://www.semanticscholar.org/paper/8e7debeaffc9e6172a107788b297dff78bba1ce8"
     },
     {
@@ -608,6 +608,21 @@
       ],
       "cited_by_count": 0,
       "url": "https://www.semanticscholar.org/paper/b939dd0e1a33109d3a343f96d4c21a806b8909ad"
+    },
+    {
+      "id": "0fa4249aa64d4e7f8d836c63e4b44bb0b54ad47c",
+      "doi": "10.1109/SPACE70111.2026.11741665",
+      "title": "Hybrid-Adhesion Six-Legged Swarm Robot for Spacecraft and Habitat Inspection",
+      "year": 2026,
+      "venue": "2026 IEEE Space, Aerospace and Defence Conference (SPACE)",
+      "authors": [
+        "Rudraswamy S. B.",
+        "Rakesh M. D.",
+        "M. V. Prathvi Raj",
+        "Aniruddha S"
+      ],
+      "cited_by_count": 0,
+      "url": "https://www.semanticscholar.org/paper/0fa4249aa64d4e7f8d836c63e4b44bb0b54ad47c"
     },
     {
       "id": "152e8e0e7ebd2ba44f134305d933d221fcac24f3",
