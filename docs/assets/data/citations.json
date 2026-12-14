@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
   "source_url": "https://openalex.org",
-  "generated_at": "2026-12-07T06:37:38.327836+00:00",
+  "generated_at": "2026-12-14T06:43:18.306818+00:00",
   "note": "OpenAlex for metadata; Semantic Scholar for citing lists when available. Not Google Scholar.",
   "seeds": [
     {
@@ -35,7 +35,7 @@
         "Héctor Azpúrua",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 38,
+      "cited_by_count": 39,
       "url": "https://doi.org/10.1109/sbr-lars-r.2017.8215317",
       "key": "hero2017",
       "role": "platform",
@@ -94,7 +94,7 @@
         "Takuya Yoshioka",
         "Shyamnath Gollakota"
       ],
-      "cited_by_count": 24,
+      "cited_by_count": 26,
       "url": "https://www.semanticscholar.org/paper/b6ad4abba34870dc06d84c615fbe1c0c24a5d23c"
     },
     {
@@ -186,6 +186,23 @@
       "url": "https://www.semanticscholar.org/paper/fb18eba2e5e31a1087e117b24884ddb0cafd76c4"
     },
     {
+      "id": "83f71fefb9d9cf32267e3ac561cdda5db679ac0e",
+      "doi": "10.48550/arXiv.2502.15937",
+      "title": "Discovery and Deployment of Emergent Robot Swarm Behaviors via Representation Learning and Real2Sim2Real Transfer",
+      "year": 2025,
+      "venue": "Adaptive Agents and Multi-Agent Systems",
+      "authors": [
+        "Connor Mattson",
+        "Varun Raveendra",
+        "Ricardo Vega",
+        "Cameron Nowzari",
+        "Daniel S. Drew",
+        "Daniel S. Brown"
+      ],
+      "cited_by_count": 11,
+      "url": "https://www.semanticscholar.org/paper/83f71fefb9d9cf32267e3ac561cdda5db679ac0e"
+    },
+    {
       "id": "620a45490106175d36eaa7430a2173be928fc0a8",
       "doi": "10.1109/LRA.2022.3190638",
       "title": "Chemistry-Inspired Pattern Formation With Robotic Swarms",
@@ -227,23 +244,6 @@
       ],
       "cited_by_count": 10,
       "url": "https://www.semanticscholar.org/paper/87a105a1422d70b25e251cda2b7b95bc309aad57"
-    },
-    {
-      "id": "83f71fefb9d9cf32267e3ac561cdda5db679ac0e",
-      "doi": "10.48550/arXiv.2502.15937",
-      "title": "Discovery and Deployment of Emergent Robot Swarm Behaviors via Representation Learning and Real2Sim2Real Transfer",
-      "year": 2025,
-      "venue": "Adaptive Agents and Multi-Agent Systems",
-      "authors": [
-        "Connor Mattson",
-        "Varun Raveendra",
-        "Ricardo Vega",
-        "Cameron Nowzari",
-        "Daniel S. Drew",
-        "Daniel S. Brown"
-      ],
-      "cited_by_count": 10,
-      "url": "https://www.semanticscholar.org/paper/83f71fefb9d9cf32267e3ac561cdda5db679ac0e"
     },
     {
       "id": "ec1fa5f9f3dd7df19f766532b7cf32f885e867ff",
