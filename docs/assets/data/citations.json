@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
   "source_url": "https://openalex.org",
-  "generated_at": "2026-12-14T06:43:18.306818+00:00",
+  "generated_at": "2026-12-21T06:32:54.761574+00:00",
   "note": "OpenAlex for metadata; Semantic Scholar for citing lists when available. Not Google Scholar.",
   "seeds": [
     {
@@ -69,7 +69,7 @@
       "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "authors": [
         "Paulo Alfredo Frota Rezeck",
-        "Renato Assunção",
+        "Renato Martins Assunção",
         "Luiz Chaimowicz"
       ],
       "cited_by_count": 16,
@@ -94,7 +94,7 @@
         "Takuya Yoshioka",
         "Shyamnath Gollakota"
       ],
-      "cited_by_count": 26,
+      "cited_by_count": 28,
       "url": "https://www.semanticscholar.org/paper/b6ad4abba34870dc06d84c615fbe1c0c24a5d23c"
     },
     {
@@ -151,7 +151,7 @@
         "Ahmed T. Sadiq",
         "F. Raheem"
       ],
-      "cited_by_count": 18,
+      "cited_by_count": 19,
       "url": "https://www.semanticscholar.org/paper/175c6218b8a782581a1f8f2556ed302c648ee7f0"
     },
     {
@@ -322,6 +322,21 @@
       "url": "https://www.semanticscholar.org/paper/d875e2e52af8adbce1d8cc50e032d18262cc6f89"
     },
     {
+      "id": "50e21b96bc000195f2821ddcce4c12ce13c42312",
+      "doi": "10.3390/s25196115",
+      "title": "From Network Sensors to Intelligent Systems: A Decade-Long Review of Swarm Robotics Technologies",
+      "year": 2025,
+      "venue": "Italian National Conference on Sensors",
+      "authors": [
+        "Fouad Chaouki Refis",
+        "N. Mahammedi",
+        "Chaker Abdelaziz Kerrache",
+        "S. Dhelim"
+      ],
+      "cited_by_count": 4,
+      "url": "https://www.semanticscholar.org/paper/50e21b96bc000195f2821ddcce4c12ce13c42312"
+    },
+    {
       "id": "c36452b8c697c5165118c5495792257a66c85d08",
       "doi": "10.1109/LARS64411.2024.10786400",
       "title": "CuyBot: A Compact and Low-Cost Tracked Robot with vSLAM for Ventilation Duct Inspection.",
@@ -394,21 +409,6 @@
       ],
       "cited_by_count": 4,
       "url": "https://www.semanticscholar.org/paper/b639ca4becb37dd6b91cb1dccc34a0a25046929d"
-    },
-    {
-      "id": "50e21b96bc000195f2821ddcce4c12ce13c42312",
-      "doi": "10.3390/s25196115",
-      "title": "From Network Sensors to Intelligent Systems: A Decade-Long Review of Swarm Robotics Technologies",
-      "year": 2025,
-      "venue": "Italian National Conference on Sensors",
-      "authors": [
-        "Fouad Chaouki Refis",
-        "N. Mahammedi",
-        "Chaker Abdelaziz Kerrache",
-        "S. Dhelim"
-      ],
-      "cited_by_count": 3,
-      "url": "https://www.semanticscholar.org/paper/50e21b96bc000195f2821ddcce4c12ce13c42312"
     },
     {
       "id": "f2e15422ae7d3febbccb8b0953d6d418fee5b3ac",
@@ -496,6 +496,20 @@
       "url": "https://www.semanticscholar.org/paper/e479ac64aabf54020975b4e561393c88185bd70c"
     },
     {
+      "id": "4b5e1b6ae0c496c96c39cd6befd7c750c61a7d46",
+      "doi": "10.1109/LARS/SBR/WRE59448.2023.10333016",
+      "title": "Attabot 2.0: An Open-Source Educational Robot for Mechatronics and Robotics Studies",
+      "year": 2023,
+      "venue": "Latin American Robotics Symposium",
+      "authors": [
+        "J. D. Ferreira",
+        "João Paulo da Silva Fonseca",
+        "José Jean-Paul Zanlucchi de Souza Tavares"
+      ],
+      "cited_by_count": 2,
+      "url": "https://www.semanticscholar.org/paper/4b5e1b6ae0c496c96c39cd6befd7c750c61a7d46"
+    },
+    {
       "id": "604a7f22a7b4e1c58c632e6f6dcceaad4b714b9d",
       "doi": "10.1109/MECO49872.2020.9134247",
       "title": "Architecture of Swarm Robotics System Software Infrastructure",
@@ -537,20 +551,6 @@
       ],
       "cited_by_count": 1,
       "url": "https://www.semanticscholar.org/paper/0692e845d912890c5801a60b825395b8463395dd"
-    },
-    {
-      "id": "4b5e1b6ae0c496c96c39cd6befd7c750c61a7d46",
-      "doi": "10.1109/LARS/SBR/WRE59448.2023.10333016",
-      "title": "Attabot 2.0: An Open-Source Educational Robot for Mechatronics and Robotics Studies",
-      "year": 2023,
-      "venue": "Latin American Robotics Symposium",
-      "authors": [
-        "J. D. Ferreira",
-        "João Paulo da Silva Fonseca",
-        "José Jean-Paul Zanlucchi de Souza Tavares"
-      ],
-      "cited_by_count": 1,
-      "url": "https://www.semanticscholar.org/paper/4b5e1b6ae0c496c96c39cd6befd7c750c61a7d46"
     },
     {
       "id": "58b362d1fd8f126b7aed3757c57ebf4dde40fb96",
