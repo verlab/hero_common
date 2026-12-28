@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
   "source_url": "https://openalex.org",
-  "generated_at": "2026-12-21T06:32:54.761574+00:00",
+  "generated_at": "2026-12-28T06:34:46.480295+00:00",
   "note": "OpenAlex for metadata; Semantic Scholar for citing lists when available. Not Google Scholar.",
   "seeds": [
     {
@@ -16,7 +16,7 @@
         "Maurício Ferrari Santos Corrêa",
         "Luiz Chaimowicz"
       ],
-      "cited_by_count": 30,
+      "cited_by_count": 31,
       "url": "https://doi.org/10.1007/s10514-023-10100-0",
       "key": "hero2",
       "role": "platform",
@@ -133,7 +133,7 @@
       "venue": "Autonomous Robots",
       "authors": [
         "Paulo A. F. Rezeck",
-        "Héctor Azpúrua",
+        "Héctor I. Azpúrua",
         "Maurício F. S. Corrêa",
         "L. Chaimowicz"
       ],
@@ -359,7 +359,7 @@
       "authors": [
         "Zhao Ma",
         "Jia-Cheng Liang",
-        "Hongyi Wang",
+        "Hong-Yi Wang",
         "Shi-Liang Guo",
         "Pei-Dong Huo",
         "Yin Zhang",
@@ -475,7 +475,7 @@
       "venue": "International Workshop on Modelling and Simulation for Autonomous Systems",
       "authors": [
         "F. Arvin",
-        "T. Krajnı́k",
+        "T. Krajník",
         "A. E. Turgut"
       ],
       "cited_by_count": 3,
